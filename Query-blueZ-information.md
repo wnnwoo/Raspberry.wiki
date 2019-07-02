@@ -1,4 +1,4 @@
-**pi@raspberrypi-wnnwoo:~ $ dpkg --status bluez**
+### **pi@raspberrypi-wnnwoo:~ $ dpkg --status bluez**
 Package: bluez
 Status: install ok installed
 Priority: optional
