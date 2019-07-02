@@ -1,3 +1,9 @@
+### **pi@raspberrypi-wnnwoo:~ $ hciconfig**
+hci0:	Type: Primary  Bus: UART
+	BD Address: B8:27:EB:5C:72:E0  ACL MTU: 1021:8  SCO MTU: 64:1
+	UP RUNNING PSCAN 
+	RX bytes:820 acl:0 sco:0 events:54 errors:0
+	TX bytes:2529 acl:0 sco:0 commands:54 errors:0
 ### **pi@raspberrypi-wnnwoo:~ $ dpkg --status bluez**
 Package: bluez
 Status: install ok installed
